@@ -1,0 +1,5 @@
+incident_id,project_id,date,type,baseline_cost_tnd_fake,description
+I01,A00003,2026-12-04,wrong breaker,420,DC breaker used where AC breaker was needed; return trip and rework
+I02,A00008,2026-12-09,mismatch panel inverter,2300,550 W panels sent with a 3.6 kW inverter kit; inverter overloaded
+I03,A00012,2026-12-10,vehicle breakdown,650,Caddy broken down; crew idle half a day; project delayed
+I04,A00017,2026-12-15,missing part on site,900,Earth cable missing; long trip back to warehouse

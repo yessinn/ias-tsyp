@@ -1,0 +1,12 @@
+rule_id,area,rule,type
+R01,stock,Picking is valid only if the box QR code matches the lit slot,hard
+R02,stock,Stock changes only after the stock manager approves the cart,hard
+R03,stock,Boxes carry the project ID; stock managers never see client data,hard
+R04,compat,Inverter power must fit panel total power (DC/AC ratio between 0.9 and 1.3),hard
+R05,compat,Breaker rating must match the inverter AC output current,hard
+R06,dispatch,Vehicle payload must be above the load weight; seats above crew size,hard
+R07,dispatch,A driver rests 24 hours between two trips,hard
+R08,dispatch,Crew needs at least one electrician certified person,hard
+R09,dispatch,Two projects in one trip only if the detour stays small,soft
+R10,ranking,"Rank by crew availability, distance, payment (100 percent first), stock",soft
+R11,gate,STEG approval must be approved before the project is launched,hard

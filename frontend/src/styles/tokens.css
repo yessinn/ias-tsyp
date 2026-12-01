@@ -1,0 +1,40 @@
+/* Design tokens — the ONLY place colours are defined. See design-system/MASTER.md section 3.
+   Direction (Nov 2026): light logistics-dashboard style. GPC logo blue is the accent; leaf green is
+   reserved for success actions; warehouses are always shown as labelled W1 / W2 chips. */
+:root {
+  --paper: #F4F6FA;        /* canvas */
+  --surface: #FFFFFF;      /* cards */
+  --line: #E6E9F0;
+  --line-strong: #8C8F93;  /* control borders, 3:1 */
+  --ink: #1A1D29;
+  --muted: #64697A;
+  --brand: #1870B0;        /* GPC logo blue: active nav, buttons, links, focus */
+  --brand-ink: #125A8F;
+  --brand-tint: #E8F1FA;
+  --success: #0B7A3E;      /* GPC leaf green: big "done" actions only */
+  --success-ink: #08602F;
+  /* Warehouse identity (domain rule): always with the W1 / W2 label */
+  --w1: #1870B0;
+  --w1-tint: #E3EEF7;
+  --w2: #E8892F;
+  --w2-text: #A84F0C;
+  --w2-tint: #FBEBDB;
+  /* Status — always with an icon and text */
+  --ok: #1E7A3C;
+  --ok-bg: #E6F4EA;
+  --risk: #8A5A00;
+  --risk-bg: #FCF1DA;
+  --blocked: #C62828;
+  --blocked-bg: #FDE8E8;
+  /* Chart categories (colour-blind-safe; values always printed too) */
+  --chart-1: #1870B0; --chart-2: #E8892F; --chart-3: #2A9D8F; --chart-4: #7B3F72; --chart-5: #8C8F93;
+  --sun: #F8E800;          /* GPC sun yellow: decorative accent only */
+  /* Virtual shelf */
+  --shelf: #2B3036;
+  --shelf-slot: #3A4047;
+  --shadow-card: 0 1px 2px rgba(16, 24, 40, .04), 0 2px 8px rgba(16, 24, 40, .05);
+  --motion: 160ms;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --motion: 0ms; }
+}

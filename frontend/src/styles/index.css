@@ -1,0 +1,80 @@
+@import "leaflet/dist/leaflet.css";
+@import "@fontsource/rubik/400.css";
+@import "@fontsource/rubik/500.css";
+@import "@fontsource/rubik/600.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+@import "./tokens.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { font-variant-numeric: tabular-nums; -webkit-text-size-adjust: 100%; }
+  body { @apply bg-paper text-ink font-sans text-base antialiased; }
+  h1, h2, h3 { @apply font-semibold; text-wrap: balance; }
+  :focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; border-radius: 4px; }
+  button, [role="button"] { touch-action: manipulation; }
+  ::selection { background: var(--brand-tint); }
+}
+
+@layer components {
+  .mono { @apply font-mono; font-variant-numeric: tabular-nums; letter-spacing: 0; }
+  .hairline { @apply border border-line; }
+  .panel { @apply bg-surface border border-line rounded-lg; box-shadow: var(--shadow-card); }
+  .t-motion { transition-duration: var(--motion); transition-timing-function: cubic-bezier(.2,.8,.2,1); }
+  .skeleton { background: linear-gradient(90deg, var(--line) 0%, var(--surface) 50%, var(--line) 100%); background-size: 200% 100%;
+    animation: sk 1.2s ease-in-out infinite; border-radius: 4px; }
+  @keyframes sk { from { background-position: 200% 0 } to { background-position: -200% 0 } }
+  @media (prefers-reduced-motion: reduce) { .skeleton { animation: none; } }
+  .slot-blink { animation: blink 0.9s steps(2, start) infinite; }
+  @keyframes blink { 50% { opacity: .35 } }
+  @media (prefers-reduced-motion: reduce) { .slot-blink { animation: none; } }
+}
+
+.leaflet-container { font-family: "Rubik", sans-serif; background: var(--paper); }
+.leaflet-tooltip { font-family: "IBM Plex Mono", monospace; font-size: 12px; border-radius: 4px; border-color: var(--line); box-shadow: none; }
+
+@media print {
+  body { background: #fff; }
+  .no-print { display: none !important; }
+}
+
+/* Street tiles toned down to a light grey so operational markers stay the focus */
+.gpc-tiles { filter: grayscale(.55) saturate(.8) brightness(1.04); }
+.leaflet-control-attribution { font-size: 11px; }
+
+@keyframes shake { 0%, 100% { transform: translateX(0) } 25% { transform: translateX(-4px) } 75% { transform: translateX(4px) } }
+@media (prefers-reduced-motion: reduce) { [class*="animate-[shake"] { animation: none !important; } }
+@keyframes drawer { from { transform: translateX(24px); opacity: .6 } to { transform: none; opacity: 1 } }
+@media (prefers-reduced-motion: reduce) { [class*="animate-[drawer"] { animation: none !important; } }
+
+/* Client portal scenes (decorative motion; all stopped under reduced motion) */
+@keyframes s-drive { from { transform: translateX(-120px) } to { transform: translateX(520px) } }
+@keyframes s-arrive { from { transform: translateX(-130px) } to { transform: translateX(20px) } }
+@keyframes s-walk { 0%, 100% { transform: translateX(0) } 50% { transform: translateX(14px) } }
+@keyframes s-bob { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(-4px) } }
+@keyframes s-spin { to { transform: rotate(360deg) } }
+@keyframes s-msg { 0%, 15% { opacity: 0 } 25%, 100% { opacity: 1 } }
+@keyframes s-draw { from { stroke-dashoffset: 200 } to { stroke-dashoffset: 0 } }
+@keyframes s-box { 0% { transform: translate(0, 0); opacity: 0 } 15% { opacity: 1 } 80% { transform: translate(150px, 0); opacity: 1 } 100% { transform: translate(170px, 0); opacity: 0 } }
+@keyframes s-pulse { 0%, 100% { opacity: 1 } 50% { opacity: .55 } }
+@keyframes s-panel { 0% { opacity: 0; transform: translateY(-10px) } 100% { opacity: 1; transform: none } }
+@keyframes s-road { to { stroke-dashoffset: -64 } }
+@keyframes s-sun { 0%, 100% { transform: scale(1) } 50% { transform: scale(1.06) } }
+.scene-drive { animation: s-drive 6s linear infinite; }
+.scene-arrive { animation: s-arrive 2.4s ease-out forwards; }
+.scene-walk { animation: s-walk 2.4s ease-in-out infinite; }
+.scene-bob { animation: s-bob 1.6s ease-in-out infinite; }
+.scene-spin { animation: s-spin 3s linear infinite; transform-box: fill-box; transform-origin: center; }
+.scene-msg { animation: s-msg 3.2s ease-out infinite; }
+.scene-draw { stroke-dasharray: 200; animation: s-draw 2.4s ease-out infinite alternate; }
+.scene-box { animation: s-box 2.8s ease-in-out infinite; }
+.scene-pulse { animation: s-pulse 1.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.scene-panel { animation: s-panel .6s ease-out both; }
+.scene-road { animation: s-road 1.2s linear infinite; }
+.scene-sun { animation: s-sun 4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.scene-ray { animation: s-pulse 1.4s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  [class*="scene-"] { animation: none !important; }
+}

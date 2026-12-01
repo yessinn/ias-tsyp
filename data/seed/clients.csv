@@ -1,0 +1,21 @@
+client_id,client_name,town,lat,lon,payment_pct
+C0001,Slim Mkaouar,Skhira,34.32145,10.07812,50
+C0002,Ali Zribi,Jebeniana,35.02089,10.92442,100
+C0003,Emna Hamdi,Sfax,34.75698,10.78941,50
+C0004,Dorra Mkaouar,Mahres,34.50196,10.48712,100
+C0005,Hana Hamdi,Mahres,34.502,10.48857,50
+C0006,Khawla Landolsi,El Jem,35.29047,10.68077,100
+C0007,Olfa Fourati,Sfax,34.73813,10.74619,50
+C0008,Amel Omrani,Kerkennah,34.74057,11.17726,50
+C0009,Ines Ben Youssef,Sfax,34.76227,10.73947,50
+C0010,Nabil Ellouze,Sousse,35.85537,10.61015,50
+C0011,Lotfi Chebbi,Sfax,34.72821,10.73979,50
+C0012,Sabrine Chebbi,Sfax,34.76283,10.74821,50
+C0013,Ines Triki,Sfax,34.76571,10.76624,100
+C0014,Fathi Ben Youssef,Jebeniana,35.01775,10.92074,50
+C0015,Ines Dhouib,Mahdia,35.4824,11.06072,50
+C0016,Sabrine Zribi,Agareb,34.74862,10.54469,100
+C0017,Olfa Triki,Kerkennah,34.71379,11.16817,50
+C0018,Fathi Ben Ammar,Bizerte,37.24866,9.88177,50
+C0019,Wassim Hamdi,Agareb,34.72001,10.53242,50
+C0020,Khawla Saidi,Gabes,33.89995,10.07962,50

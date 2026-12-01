@@ -1,0 +1,3 @@
+warehouse_id,name,type,town,lat,lon,card_color,manager_id,led_slots
+W1,Entrepot lourd,"heavy: panels, stones, aluminium",Sfax,34.7569,10.715,blue,E02,30
+W2,Petit entrepot,"light: cables, breakers, boxes, inverters",Sfax,34.7391,10.7589,orange,E03,40

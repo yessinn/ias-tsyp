@@ -1,0 +1,6 @@
+supplier_id,name,supplies,lead_time_days,quality_score_10
+S01,Solaris Maghreb Distribution (fictional),"panels, inverters",7,8.5
+S02,ElectroPlus Sfax (fictional),"breakers, boxes",3,9.0
+S03,Cables et Fils du Sud (fictional),"cables, ties",3,8.0
+S04,Alu Profiles Tunisie (fictional),"rails, clamps",5,7.5
+S05,Beton Prefa Gremda (fictional),concrete stones,2,9.5

@@ -1,0 +1,5 @@
+vehicle_id,brand,model,type,plate_fake,max_persons,max_payload_kg,fuel_l_per_100km,gps_device,status
+V01,Isuzu,D-Max,pickup,208 TUN 1520,2,1000,9.5,GPS-V01,available
+V02,Isuzu,D-Max,pickup,107 TUN 2535,2,1000,9.5,GPS-V02,available
+V03,Volkswagen,Caddy Cargo,van,155 TUN 4811,3,650,7.5,GPS-V03,available
+V04,Mitsubishi Fuso,Canter,truck,229 TUN 1434,5,3000,14.0,GPS-V04,available

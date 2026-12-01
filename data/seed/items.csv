@@ -1,0 +1,18 @@
+sku,name,brand,category,warehouse,shelf_slot,led_index,unit,stock_qty,min_stock,unit_cost_tnd,weight_kg,supplier_id,lead_time_days
+PV-450,PV panel 450 W,JinkoSolar Tiger Neo,panel,W1,A1-01,1,pcs,120,40,330,23.0,S01,7
+PV-550,PV panel 550 W,JA Solar,panel,W1,A1-02,2,pcs,46,20,400,28.0,S01,7
+BAL-25,Concrete ballast stone 25 kg,local,structure,W1,A1-03,3,pcs,300,80,9,25.0,S05,2
+RAIL-2M,Aluminium rail 2 m,local,structure,W1,A1-04,4,pcs,100,30,38,1.6,S04,5
+RAIL-1M,Aluminium rail 1 m,local,structure,W1,A1-05,5,pcs,300,80,20,0.8,S04,5
+CLAMP-AL,Aluminium clamp,local,structure,W1,A1-06,6,pcs,400,100,3.5,0.1,S04,5
+INV-3.6,Inverter 1-phase 3.6 kW,SolaX X1-Boost 3.6K,inverter,W2,B1-01,1,pcs,15,5,1900,17.0,S01,7
+INV-5.0,Inverter 1-phase 5 kW,SolaX X1-Boost 5.0K,inverter,W2,B1-02,2,pcs,8,3,2500,19.0,S01,7
+BRK-DC-16,DC breaker 2P 16 A 1000 V,Schneider Electric,breaker,W2,B1-03,3,pcs,80,25,85,0.3,S02,3
+BRK-AC-20,AC breaker 2P 20 A curve C,Legrand,breaker,W2,B1-04,4,pcs,80,25,28,0.2,S02,3
+BRK-AC-32,AC breaker 2P 32 A curve C,Legrand,breaker,W2,B1-05,5,pcs,40,15,35,0.2,S02,3
+BOX-BRK,Breaker box IP65,Legrand,box,W2,B1-06,6,pcs,100,30,45,1.5,S02,3
+BOX-INV,Inverter box IP65,Legrand,box,W2,B1-07,7,pcs,50,15,70,2.5,S02,3
+CAB-MC4-M,Solar cable 4 mm2 male MC4,Staubli connectors,cable,W2,B1-08,8,pcs,200,60,14,0.6,S03,3
+CAB-MC4-F,Solar cable 4 mm2 female MC4,Staubli connectors,cable,W2,B1-09,9,pcs,200,60,14,0.6,S03,3
+CAB-EARTH-6,"Earth cable 6 mm2 green-yellow, 10 m",local,cable,W2,B1-10,10,coil,60,20,22,1.0,S03,3
+TIE-CAB,"Cable ties, pack of 100",local,accessory,W2,B1-11,11,pack,150,40,6,0.2,S03,3

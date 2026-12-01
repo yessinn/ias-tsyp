@@ -1,0 +1,16 @@
+employee_id,name,role,team,is_driver,licence,electrician_certified,home_town,hire_date,performance_score_start,status
+E01,Mohamed Amine Trabelsi,Project manager,Management,0,B,0,Sfax,2019-03-04,88,active
+E02,Sirine Ben Salah,Stock manager W1,Stock,0,,0,Sfax,2021-09-13,71,active
+E03,Yassine Jebali,Stock manager W2,Stock,0,,0,Sfax,2022-01-10,68,active
+E04,Rim Chaabane,Purchasing,Purchasing,0,,0,Sfax,2020-06-01,91,active
+E05,Walid Zouari,Sales,Commercial,0,B,0,Sfax,2020-11-16,76,active
+E06,Imen Kammoun,HR,HR,0,,0,Sfax,2018-02-05,75,active
+E07,Hichem Karray,Driver and installer,Field,1,"B,C",0,Sfax,2019-10-07,75,active
+E08,Khaled Ayadi,Installer,Field,0,B,1,Sfax,2020-02-17,72,active
+E09,Skander Mezghani,Driver and installer,Field,1,"B,C",0,Mahres,2021-04-05,91,active
+E10,Nour Hammami,Installer,Field,0,,0,Sfax,2023-01-09,71,active
+E11,Firas Bouaziz,Installer,Field,0,B,0,Jebeniana,2022-07-18,89,active
+E12,Oussema Gharbi,Driver and installer,Field,1,"B,C",0,Sfax,2022-03-21,91,active
+E13,Marwa Sellami,Installer,Field,0,B,1,Sfax,2021-12-06,85,active
+E14,Rached Masmoudi,Installer,Field,0,,0,Agareb,2023-05-02,70,active
+E15,Ahmed Mejri,Driver and installer,Field,1,B,0,Sfax,2024-02-12,86,active
